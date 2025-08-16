@@ -1,19 +1,16 @@
 
-
-
-
 # Adding Coolify with a webhook. 
 
 If you want to be able to deploy to coolify with a webhook, after building the docker image via github container registry, there are some steps that you have to work through. 
 1. Create a new coolify project
-2. Create a new webhook for the project
-3. Get the webhook url for the project in the webhook settings
-4. Add the coolify webhook url to the github repo as a secret 
-5. Create the coolify token in coolify's api tab
-6. Add the coolify token to the github repo as a secret
-7. Add the following yaml to the github worflows directory (`.github/workflows`)
-8. Finally make sure that the coolify instance has premissions to interact with the [github container registry](https://coolify.io/docs/knowledge-base/docker/registry)
+2. Get the webhook url for the project in the webhook settings
+3. Add the coolify webhook url to the github repo as a secret 
+4. Create the coolify token in coolify's Keys/Tokens tab
+5. Add the coolify token to the github repo as a secret
+6. Add the [following yaml](#example-workflow-file) to the github worflows directory (`.github/workflows`)
+7. Finally make sure that the coolify instance has premissions to interact with the [github container registry](https://coolify.io/docs/knowledge-base/docker/registry)
 
+## Example workflow file 
 ```yaml
 on:
   push:
