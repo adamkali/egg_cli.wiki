@@ -41,7 +41,7 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/adamkali/fullstack_app:stable
+          tags: ghcr.io/yourname/example:tag
 
   deploy:
     runs-on: ubuntu-latest
