@@ -1,20 +1,6 @@
----
-title: adding-coolify
-description: Adding coolify
-author: adamkali
-categories: 
-  - Egg
-  - Golang
-  - CLI
-  - Add-ons
-  - Wiki
-created: 2025-08-16T18:34:51-0500
-updated: 2025-09-03T18:24:43-0500
-version: 1.1.1
----
 
 
-# Adding Coolify with a webhook. 
+
 
 If you want to be able to deploy to coolify with a webhook, after building the docker image via github container registry, there are some steps that you have to work through. 
 1. Create a new coolify project
